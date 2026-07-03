@@ -1,3 +1,12 @@
 <resources>
     <string name="app_name">Tjeansy App</string>
+    <string name="menu_title">Menu Utama Tjeansy App</string>
+    <string name="btn_money_reader">Uang Rupiah</string>
+    <string name="btn_document_reader">Dokumen</string>
+    <string name="btn_color_detection">Warna</string>
+    <string name="btn_light_detection">Cahaya</string>
+    <string name="btn_receipt_reader">Struk Belanja</string>
+    <string name="btn_sos_button">SOS Cerdas</string>
+    <string name="btn_voice_calculator">Kalkulator</string>
+    <string name="btn_qibla_compass">Kompas Kiblat</string>
 </resources>

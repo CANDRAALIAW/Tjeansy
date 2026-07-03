@@ -4,25 +4,40 @@
 
     <uses-permission android:name="android.permission.CAMERA" />
     <uses-feature android:name="android.hardware.camera.any" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-feature android:name="android.hardware.telephony" android:required="false" />
+    <uses-permission android:name="android.permission.SEND_SMS" tools:ignore="ProtectedPermissions,all" />
 
     <application
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
-        android:icon="@drawable/chatgpt_image_28_jun_2026__23_40_33"
+        android:icon="@drawable/chatgpt_image_3_jul_2026__23_39_08"
         android:label="@string/app_name"
-        android:roundIcon="@drawable/chatgpt_image_28_jun_2026__23_40_33"
+        android:roundIcon="@drawable/chatgpt_image_3_jul_2026__23_39_08"
         android:supportsRtl="true"
         android:theme="@style/Theme.TjeansyApp">
+        
         <activity
             android:name=".MainActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <activity android:name=".DocumentReaderActivity" />
+        <activity android:name=".MoneyReaderActivity" />
+        <activity android:name=".ColorDetectionActivity" />
+        <activity android:name=".LightDetectionActivity" />
+        <activity android:name=".ReceiptReaderActivity" />
+        <activity android:name=".SosButtonActivity" />
+        <activity android:name=".VoiceCalculatorActivity" />
+        <activity android:name=".QiblaCompassActivity" />
+
     </application>
 
 </manifest>
